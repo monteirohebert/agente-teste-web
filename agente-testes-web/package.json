@@ -1,0 +1,26 @@
+{
+  "name": "agente-testes-web",
+  "version": "1.0.0",
+  "description": "Agente inteligente para testes automatizados de páginas web com Playwright e Gherkin",
+  "main": "src/agente.js",
+  "scripts": {
+    "start": "node src/agente.js",
+    "dev": "node src/agente.js",
+    "teste:basico": "node src/agente.js --url https://example.com",
+    "teste:gherkin": "node src/agente.js --arquivo testes/teste-basico.feature"
+  },
+  "keywords": [
+    "testes",
+    "automacao",
+    "playwright",
+    "gherkin",
+    "ia"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "dotenv": "^16.3.1",
+    "playwright": "^1.45.0"
+  }
+}
